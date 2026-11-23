@@ -85,7 +85,7 @@
           <a class="google-play-badge" href="{{ play_url }}" target="_blank" rel="noopener noreferrer" aria-label="{{ t.common.google_play_aria | escape }}">
             <img src="/badges/google-play-en.png" alt="{{ t.common.google_play_alt | escape }}" width="646" height="250">
           </a>
-          <p class="guide-free">{{ t.guides.free_note }}</p>
+          <p class="guide-free">{{ page.free_note | default: t.guides.free_note }}</p>
         </div>
         <figure class="guide-video">
           <video controls muted loop playsinline preload="metadata" width="576" height="1248" poster="{{ page.poster }}" aria-label="{{ page.video_label | escape }}">
