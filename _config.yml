@@ -75,6 +75,8 @@ languages:
 
 exclude:
   - README.md
+  - AGENTS.md
+  - CLAUDE.md
   - index_final.html
   - styles_final.css
 
