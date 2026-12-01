@@ -18,6 +18,6 @@ The small script in `assets/site.js` handles the language selector (it remembers
 
 `404.html` (layout `_layouts/not_found.html`) is the page GitHub Pages serves for unknown URLs. `assets/social/slideink-og.png` is the image shown when a page is shared.
 
-The homepage hero video (`assets/video/`) shows the real app: the panel slides out over the home screen and the SlideInk pen draws the stroke and writes the slogan. `assets/hero-demo.js` plays it once when it is on screen and drives the small pause/replay button; visitors who prefer reduced motion see the final frame. The slogan text (`slogan` in `_config.yml`) is also in the page for screen readers and search engines.
+The homepage hero video is a real recording of the app in the page language (`assets/video/<language>/`: MP4, WebM and a poster of the last frame): the panel slides out over the home screen, the pen draws the yellow stroke and writes a short line, then a reminder is typed, set for the evening with the bell, and the reminder card appears. `assets/hero-demo.js` plays it once when it is on screen and drives the small pause/replay button; visitors who prefer reduced motion see the final frame. Its screen-reader description is `home.hero.video_label` and the handwritten line is in the page as hidden text (`home.hero.video_text`). The English brand slogan (`slogan` in `_config.yml`) is no longer used by the templates.
 
 The site does not use cookies, analytics or trackers.

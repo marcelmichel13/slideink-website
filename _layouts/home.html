@@ -60,8 +60,8 @@
         <div class="mobile-menu-panel">
           <nav aria-label="{{ t.nav.primary_aria | escape }}">
             <a href="{{ current_language.home }}">{{ t.nav.home }}</a>
-            <a href="{{ current_language.home }}#features">{{ t.nav.features }}</a>
             <a href="{{ current_language.home }}#screenshots">{{ t.nav.screenshots }}</a>
+            <a href="{{ current_language.home }}#features">{{ t.nav.features }}</a>
             {% if guides_index %}<a href="{{ guides_index.url }}">{{ t.nav.guides }}</a>{% endif %}
             <a href="{{ current_language.support }}">{{ t.nav.support }}</a>
           </nav>
@@ -74,8 +74,8 @@
         </div>
       </details>
       <nav aria-label="{{ t.nav.primary_aria | escape }}">
-        <a href="{{ current_language.home }}#features">{{ t.nav.features }}</a>
         <a href="{{ current_language.home }}#screenshots">{{ t.nav.screenshots }}</a>
+        <a href="{{ current_language.home }}#features">{{ t.nav.features }}</a>
         {% if guides_index %}<a href="{{ guides_index.url }}">{{ t.nav.guides }}</a>{% endif %}
         <a href="{{ current_language.support }}">{{ t.nav.support }}</a>
       </nav>
@@ -107,9 +107,9 @@
 
       <div class="hero-visual hero-demo" data-hero-demo>
         <div class="hero-demo-frame">
-          <video class="hero-demo-video" width="600" height="1300" muted playsinline preload="metadata" poster="/assets/video/slideink-hero-poster.webp" role="img" aria-label="{{ t.home.hero.video_label | escape }}">
-            <source src="/assets/video/slideink-hero.webm" type="video/webm">
-            <source src="/assets/video/slideink-hero.mp4" type="video/mp4">
+          <video class="hero-demo-video" width="576" height="1248" muted playsinline preload="metadata" poster="/assets/video/{{ page.lang }}/slideink-hero-poster.webp" role="img" aria-label="{{ t.home.hero.video_label | escape }}">
+            <source src="/assets/video/{{ page.lang }}/slideink-hero.webm" type="video/webm">
+            <source src="/assets/video/{{ page.lang }}/slideink-hero.mp4" type="video/mp4">
           </video>
           <button class="hero-demo-control" type="button" data-hero-demo-control hidden data-label-pause="{{ t.home.hero.video_pause | escape }}" data-label-play="{{ t.home.hero.video_play | escape }}" data-label-replay="{{ t.home.hero.video_replay | escape }}">
             <svg class="icon-pause" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg>
@@ -117,27 +117,7 @@
             <svg class="icon-replay" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 3-6.7"/><path d="M3 4v5h5"/></svg>
           </button>
         </div>
-        <p class="sr-only" lang="en">{{ site.slogan.lead }} – {{ site.slogan.accent }}</p>
-      </div>
-    </section>
-
-    <section class="section" id="features">
-      <div class="section-heading">
-        <p class="eyebrow">{{ t.home.features.eyebrow }}</p>
-        <h2>{{ t.home.features.title }}</h2>
-        <p>{{ t.home.features.description }}</p>
-      </div>
-
-      <div class="feature-grid">
-        {% for feature in t.home.features.cards %}
-        <article class="feature-card">
-          <div class="feature-icon" aria-hidden="true">
-            {% case feature.icon %}{% when "bell" %}<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9M10 21h4M12 2V1"/></svg>{% when "photo" %}<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="m21 16-5-5-9 9"/></svg>{% when "pages" %}<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3h9a2 2 0 0 1 2 2v12"/><rect x="4" y="7" width="12" height="14" rx="2"/><path d="M7 11h6M7 14h6M7 17h4"/></svg>{% when "autosave" %}<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12a8 8 0 1 1-2.34-5.66"/><path d="M20 4v5h-5"/><path d="m9 12 2 2 4-4"/></svg>{% when "folder" %}<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><circle cx="12" cy="13" r="2.2"/><path d="m13.6 14.6 2 2"/></svg>{% when "lock" %}<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/><path d="M12 15v2"/></svg>{% when "share" %}<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 8 5-5 5 5"/><path d="M5 13v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6"/></svg>{% when "backup" %}<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 18a5 5 0 1 1 1.2-9.86A6 6 0 0 1 19.5 10 4 4 0 0 1 18 18z"/><path d="M12 17v-6"/><path d="m9.5 13.5 2.5-2.5 2.5 2.5"/></svg>{% else %}{{ feature.icon }}{% endcase %}
-          </div>
-          <h3>{{ feature.title }}</h3>
-          <p>{{ feature.description }}</p>
-        </article>
-        {% endfor %}
+        <p class="sr-only">{{ t.home.hero.video_text }}</p>
       </div>
     </section>
 
@@ -159,6 +139,26 @@
             </div>
           </div>
         </figure>
+        {% endfor %}
+      </div>
+    </section>
+
+    <section class="section" id="features">
+      <div class="section-heading">
+        <p class="eyebrow">{{ t.home.features.eyebrow }}</p>
+        <h2>{{ t.home.features.title }}</h2>
+        <p>{{ t.home.features.description }}</p>
+      </div>
+
+      <div class="feature-grid">
+        {% for feature in t.home.features.cards %}
+        <article class="feature-card">
+          <div class="feature-icon" aria-hidden="true">
+            {% case feature.icon %}{% when "bell" %}<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9M10 21h4M12 2V1"/></svg>{% when "photo" %}<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="m21 16-5-5-9 9"/></svg>{% when "pages" %}<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3h9a2 2 0 0 1 2 2v12"/><rect x="4" y="7" width="12" height="14" rx="2"/><path d="M7 11h6M7 14h6M7 17h4"/></svg>{% when "autosave" %}<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12a8 8 0 1 1-2.34-5.66"/><path d="M20 4v5h-5"/><path d="m9 12 2 2 4-4"/></svg>{% when "folder" %}<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><circle cx="12" cy="13" r="2.2"/><path d="m13.6 14.6 2 2"/></svg>{% when "lock" %}<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/><path d="M12 15v2"/></svg>{% when "share" %}<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 8 5-5 5 5"/><path d="M5 13v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6"/></svg>{% when "backup" %}<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 18a5 5 0 1 1 1.2-9.86A6 6 0 0 1 19.5 10 4 4 0 0 1 18 18z"/><path d="M12 17v-6"/><path d="m9.5 13.5 2.5-2.5 2.5 2.5"/></svg>{% else %}{{ feature.icon }}{% endcase %}
+          </div>
+          <h3>{{ feature.title }}</h3>
+          <p>{{ feature.description }}</p>
+        </article>
         {% endfor %}
       </div>
     </section>
