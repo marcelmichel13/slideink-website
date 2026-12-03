@@ -155,6 +155,8 @@
     "faq_title": "Häufige Fragen",
     "faq_more": "Weitere Antworten finden Sie im Support",
     "faq": [
+      { "q": "Ist SlideInk kostenlos?", "a": "Ja. Notizen und Zeichnen sind kostenlos. Erinnerungen können Sie 30 Tage lang kostenlos testen. Wenn Sie danach weiter neue erstellen möchten, können Sie SlideInk PRO kaufen. Sie zahlen nur einmal, ohne Abo." },
+      { "q": "Wo finde ich meine gespeicherten Notizen?", "a": "In der Bibliothek. Sie öffnen sie mit der Schaltfläche Bibliothek auf dem Hauptbildschirm der SlideInk-App oder mit dem Buchsymbol im Panel." },
       { "q": "Der SlideInk-Griff wird nicht angezeigt.", "a": "SlideInk benötigt die Berechtigung, über anderen Apps eingeblendet zu werden. Öffnen Sie SlideInk und erlauben Sie es, wenn Sie gefragt werden, oder aktivieren Sie es in den Einstellungen Ihres Telefons unter Apps › SlideInk." },
       { "q": "Der Griff verschwindet nach einiger Zeit oder nach einem Neustart.", "a": "Manche Telefone, zum Beispiel von Xiaomi, OPPO oder Huawei, beenden Apps im Hintergrund. Erlauben Sie SlideInk in den Einstellungen den Autostart bzw. die Ausführung im Hintergrund und deaktivieren Sie die Akku-Optimierung für die App." },
       { "q": "Wie schalte ich den Griff vorübergehend aus?", "a": "Öffnen Sie die SlideInk-App und tippen Sie auf SlideInk stoppen. Der Griff verschwindet vom Bildschirmrand, bis Sie auf SlideInk starten tippen. Ihre Notizen bleiben gespeichert, und Widgets funktionieren auch, wenn SlideInk ausgeschaltet ist." },

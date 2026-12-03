@@ -155,6 +155,8 @@
     "faq_title": "Frequently asked questions",
     "faq_more": "Find more answers in Support",
     "faq": [
+      { "q": "Is SlideInk free?", "a": "Yes. Notes and drawing are free. You can try reminders free for 30 days. If you want to keep creating new ones after that, you can buy SlideInk PRO. You pay only once, with no subscription." },
+      { "q": "Where do I find my saved notes?", "a": "In the Library. Open it with the Library button on the main screen of the SlideInk app or with the book icon in the panel." },
       { "q": "The SlideInk handle doesn’t appear.", "a": "SlideInk needs permission to display over other apps. Open SlideInk and allow it when asked, or turn it on in your phone’s Settings under Apps › SlideInk." },
       { "q": "The handle disappears after a while or after a restart.", "a": "Some phones, for example Xiaomi, OPPO or Huawei, stop apps in the background. In your phone’s settings, allow SlideInk to autostart or run in the background and turn off battery optimization for it." },
       { "q": "How do I turn the handle off for a while?", "a": "Open the SlideInk app and tap Stop SlideInk. The handle disappears from the edge of the screen until you tap Start SlideInk. Your notes stay saved, and widgets work even when SlideInk is turned off." },

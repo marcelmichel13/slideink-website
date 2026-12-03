@@ -15,7 +15,8 @@
   if (currentLanguage === 'en' && savedLanguage && savedLanguage !== 'en' && selects.length) {
     const savedOption = [...selects[0].options].find(option => option.dataset.language === savedLanguage);
     if (savedOption) {
-      window.location.replace(savedOption.value);
+      // Keep the part after # (the app links to /support/#faq), so the reader lands on the same section.
+      window.location.replace(savedOption.value + window.location.hash);
       return;
     }
   }

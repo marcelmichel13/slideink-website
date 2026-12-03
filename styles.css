@@ -814,6 +814,8 @@ footer a {
 }
 
 .faq { margin-top: 44px; }
+/* The app links to /support/#faq: keep the heading below the sticky header (same offsets as the widgets section). */
+.support-faq { scroll-margin-top: 105px; }
 
 .faq h2 {
   font-size: clamp(1.6rem, 4vw, 2.2rem);
@@ -931,6 +933,7 @@ footer a {
   .screenshot-media { padding: 22px 18px 24px; }
   .screenshot-phone { width: min(100%, 205px); }
   .widgets-section { scroll-margin-top: 87px; }
+  .support-faq { scroll-margin-top: 87px; }
   .widget-grid { grid-template-columns: 1fr; }
   .widget-preview { height: 104px; margin-bottom: 16px; }
   .widgets-collapsed .widget-card-pro { display: none; }

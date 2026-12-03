@@ -155,6 +155,8 @@
     "faq_title": "Časté otázky",
     "faq_more": "Ďalšie otázky nájdeš v Podpore",
     "faq": [
+      { "q": "Je SlideInk zadarmo?", "a": "Áno. Poznámky a kreslenie sú zadarmo. Pripomienky si môžeš vyskúšať na 30 dní zadarmo. Ak chceš aj potom vytvárať nové, môžeš si kúpiť SlideInk PRO. Zaplatíš iba raz, bez predplatného." },
+      { "q": "Kde nájdem uložené poznámky?", "a": "V Knižnici. Otvoríš ju tlačidlom Knižnica na úvodnej obrazovke SlideInku alebo ikonou knihy v paneli." },
       { "q": "Úchytka SlideInk sa nezobrazuje.", "a": "SlideInk potrebuje povolenie na zobrazenie nad inými aplikáciami. Otvor SlideInk a povoľ ho, keď ťa o to požiada, alebo ho zapni v Nastaveniach telefónu v časti Aplikácie › SlideInk." },
       { "q": "Úchytka po čase alebo po reštarte zmizne.", "a": "Niektoré telefóny, napríklad Xiaomi, OPPO alebo Huawei, zastavujú aplikácie na pozadí. V nastaveniach telefónu povoľ SlideInku automatické spúšťanie alebo beh na pozadí a vypni preň optimalizáciu batérie." },
       { "q": "Ako úchytku na čas vypnem?", "a": "Otvor appku SlideInk a ťukni na Zastaviť SlideInk. Úchytka z okraja obrazovky zmizne, kým neťukneš na Spustiť SlideInk. Poznámky ostanú uložené a widgety fungujú, aj keď je SlideInk vypnutý." },

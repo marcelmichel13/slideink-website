@@ -155,6 +155,8 @@
     "faq_title": "Preguntas frecuentes",
     "faq_more": "Más respuestas en Soporte",
     "faq": [
+      { "q": "¿SlideInk es gratis?", "a": "Sí. Las notas y el dibujo son gratis. Puedes probar los recordatorios gratis durante 30 días. Si después quieres seguir creando recordatorios nuevos, puedes comprar SlideInk PRO. Pagas una sola vez, sin suscripción." },
+      { "q": "¿Dónde encuentro mis notas guardadas?", "a": "En la Biblioteca. Ábrela con el botón Biblioteca en la pantalla principal de la app SlideInk o con el icono del libro en el panel." },
       { "q": "No aparece el controlador de SlideInk.", "a": "SlideInk necesita permiso para mostrarse sobre otras aplicaciones. Abre SlideInk y permítelo cuando te lo pida, o actívalo en los Ajustes del teléfono, en Aplicaciones › SlideInk." },
       { "q": "El controlador desaparece al cabo de un rato o tras reiniciar.", "a": "Algunos teléfonos, por ejemplo Xiaomi, OPPO o Huawei, detienen las aplicaciones en segundo plano. En los ajustes del teléfono, permite que SlideInk se inicie automáticamente o funcione en segundo plano y desactiva la optimización de batería para la app." },
       { "q": "¿Cómo desactivo el controlador durante un tiempo?", "a": "Abre la app SlideInk y toca Detener SlideInk. El controlador desaparece del borde de la pantalla hasta que toques Iniciar SlideInk. Tus notas siguen guardadas y los widgets funcionan incluso cuando SlideInk está desactivado." },

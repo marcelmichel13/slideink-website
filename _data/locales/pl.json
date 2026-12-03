@@ -155,6 +155,8 @@
     "faq_title": "Częste pytania",
     "faq_more": "Więcej odpowiedzi znajdziesz w Pomocy",
     "faq": [
+      { "q": "Czy SlideInk jest darmowy?", "a": "Tak. Notatki i rysowanie są bezpłatne. Przypomnienia możesz wypróbować bezpłatnie przez 30 dni. Jeśli potem chcesz dalej tworzyć nowe, możesz kupić SlideInk PRO. Płacisz tylko raz, bez subskrypcji." },
+      { "q": "Gdzie znajdę zapisane notatki?", "a": "W Bibliotece. Otworzysz ją przyciskiem Biblioteka na ekranie głównym aplikacji SlideInk albo ikoną książki w panelu." },
       { "q": "Uchwyt SlideInk się nie pojawia.", "a": "SlideInk potrzebuje uprawnienia do wyświetlania nad innymi aplikacjami. Otwórz SlideInk i zezwól, gdy aplikacja o to poprosi, albo włącz je w Ustawieniach telefonu w sekcji Aplikacje › SlideInk." },
       { "q": "Uchwyt znika po pewnym czasie lub po ponownym uruchomieniu.", "a": "Niektóre telefony, na przykład Xiaomi, OPPO czy Huawei, zatrzymują aplikacje w tle. W ustawieniach telefonu zezwól SlideInk na autostart lub działanie w tle i wyłącz dla niego optymalizację baterii." },
       { "q": "Jak wyłączyć uchwyt na jakiś czas?", "a": "Otwórz aplikację SlideInk i dotknij Zatrzymaj SlideInk. Uchwyt zniknie z krawędzi ekranu, dopóki nie dotkniesz Uruchom SlideInk. Notatki pozostają zapisane, a widżety działają także wtedy, gdy SlideInk jest wyłączony." },

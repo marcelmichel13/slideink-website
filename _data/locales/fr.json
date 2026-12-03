@@ -155,6 +155,8 @@
     "faq_title": "Questions fréquentes",
     "faq_more": "Plus de réponses dans l’Assistance",
     "faq": [
+      { "q": "SlideInk est-il gratuit ?", "a": "Oui. Les notes et le dessin sont gratuits. Vous pouvez essayer les rappels gratuitement pendant 30 jours. Si vous voulez ensuite continuer à en créer de nouveaux, vous pouvez acheter SlideInk PRO. Vous payez une seule fois, sans abonnement." },
+      { "q": "Où trouver mes notes enregistrées ?", "a": "Dans la Bibliothèque. Ouvrez-la avec le bouton Bibliothèque sur l’écran principal de l’application SlideInk ou avec l’icône du livre dans le panneau." },
       { "q": "La poignée SlideInk n’apparaît pas.", "a": "SlideInk a besoin de l’autorisation de s’afficher par-dessus les autres applications. Ouvrez SlideInk et accordez-la lorsqu’elle est demandée, ou activez-la dans les Paramètres du téléphone, sous Applications › SlideInk." },
       { "q": "La poignée disparaît au bout d’un moment ou après un redémarrage.", "a": "Certains téléphones, par exemple Xiaomi, OPPO ou Huawei, arrêtent les applications en arrière-plan. Dans les paramètres du téléphone, autorisez SlideInk à démarrer automatiquement ou à fonctionner en arrière-plan et désactivez l’optimisation de la batterie pour l’application." },
       { "q": "Comment désactiver la poignée pendant un moment ?", "a": "Ouvrez l’application SlideInk et touchez Arrêter SlideInk. La poignée disparaît du bord de l’écran jusqu’à ce que vous touchiez Démarrer SlideInk. Vos notes restent enregistrées et les widgets fonctionnent même lorsque SlideInk est désactivé." },

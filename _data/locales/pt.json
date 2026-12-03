@@ -155,6 +155,8 @@
     "faq_title": "Perguntas frequentes",
     "faq_more": "Mais respostas no Suporte",
     "faq": [
+      { "q": "O SlideInk é gratuito?", "a": "Sim. As notas e o desenho são gratuitos. Pode experimentar os lembretes gratuitamente durante 30 dias. Se depois quiser continuar a criar lembretes novos, pode comprar o SlideInk PRO. Paga apenas uma vez, sem subscrição." },
+      { "q": "Onde encontro as notas guardadas?", "a": "Na Biblioteca. Abra-a com o botão Biblioteca no ecrã principal da app SlideInk ou com o ícone do livro no painel." },
       { "q": "A pega do SlideInk não aparece.", "a": "O SlideInk precisa de autorização para ser apresentado sobre outras aplicações. Abra o SlideInk e permita quando for pedido, ou ative-a nas Definições do telemóvel, em Aplicações › SlideInk." },
       { "q": "A pega desaparece passado algum tempo ou depois de reiniciar.", "a": "Alguns telemóveis, por exemplo Xiaomi, OPPO ou Huawei, param as aplicações em segundo plano. Nas definições do telemóvel, permita que o SlideInk inicie automaticamente ou funcione em segundo plano e desative a otimização da bateria para a aplicação." },
       { "q": "Como desativo a pega durante algum tempo?", "a": "Abra a app SlideInk e toque em Parar SlideInk. A pega desaparece do rebordo do ecrã até tocar em Iniciar SlideInk. As suas notas ficam guardadas e os widgets funcionam mesmo quando o SlideInk está desativado." },
