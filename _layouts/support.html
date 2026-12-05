@@ -92,7 +92,7 @@
       {% for item in t.support.faq %}
       <details class="faq-item">
         <summary>{{ item.q }}</summary>
-        <p>{{ item.a }}</p>
+        <p>{{ item.a }}{% if item.guide %} <a href="{{ item.guide.url }}">{{ item.guide.text }}</a>.{% endif %}</p>
       </details>
       {% endfor %}
     </section>
