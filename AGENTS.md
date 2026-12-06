@@ -31,8 +31,8 @@ Repozitár je **verejný**. GitHub Pages zostavuje web Jekyllom z vetvy `main` n
   - stránky sú v `<jazyk>/<priečinok návodov>/<slug>/index.html`;
   - médiá sú v `assets/guides/<id>/sk` (aj pre cs) a `assets/guides/<id>/en` (pre ostatné jazyky);
   - návod bez textu v zábere (dnes `game`) má médiá priamo v `assets/guides/<id>/`;
-  - návod, ktorého záber ukazuje texty appky dôležité pre postup (dnes `page`), má médiá v každom jazyku zvlášť
-    v `assets/guides/<id>/<jazyk>/`;
+  - návod, ktorého záber ukazuje texty appky dôležité pre postup (dnes `page` a `reminder-card`), má médiá
+    v každom jazyku zvlášť v `assets/guides/<id>/<jazyk>/`;
   - sitemap ich pridá sama (stránky s `page_type: guide`), po zverejnení však over, že v nej sú.
 - **Nemazať ani nemeniť:**
   - `CNAME`;
