@@ -3,7 +3,7 @@
   "og_locale": "en_US",
   "seo": {
     "home_title": "SlideInk – Quick notes and reminders over any screen",
-    "home_description": "SlideInk lets you write, draw, type quick notes and create reminders over any Android screen without leaving the app you're using.",
+    "home_description": "SlideInk lets you write, draw, type quick notes and create reminders over any Android screen without leaving the app you’re using.",
     "privacy_title": "Privacy Policy – SlideInk",
     "privacy_description": "Learn how SlideInk stores notes locally, protects your privacy and uses Android and Google Play services.",
     "support_title": "SlideInk Support – Help and contact",
@@ -42,7 +42,7 @@
       "eyebrow": "ANDROID APP",
       "title": "Quick notes and reminders",
       "accent": "over any screen.",
-      "lead": "Write, draw, type, and capture what matters without leaving the screen you're using.",
+      "lead": "Write, draw, type, and capture what matters without leaving the screen you’re using.",
       "body": "Slide out SlideInk from the side of your phone, write or draw over any app and type notes with the keyboard. With SlideInk PRO, turn typed notes into reminders.",
       "see_slideink": "How it works",
       "availability": "Notes are free. Try reminders free for 14 days; after that, a one-time SlideInk PRO purchase unlocks new reminders.",
@@ -155,14 +155,14 @@
     "faq_title": "Frequently asked questions",
     "faq_more": "Find more answers in Support",
     "faq": [
-      { "q": "The SlideInk handle doesn't appear.", "a": "SlideInk needs permission to display over other apps. Open SlideInk and allow it when asked, or turn it on in your phone's Settings under Apps › SlideInk." },
-      { "q": "The handle disappears after a while or after a restart.", "a": "Some phones, for example Xiaomi, OPPO or Huawei, stop apps in the background. In your phone's settings, allow SlideInk to autostart or run in the background and turn off battery optimization for it." },
+      { "q": "The SlideInk handle doesn’t appear.", "a": "SlideInk needs permission to display over other apps. Open SlideInk and allow it when asked, or turn it on in your phone’s Settings under Apps › SlideInk." },
+      { "q": "The handle disappears after a while or after a restart.", "a": "Some phones, for example Xiaomi, OPPO or Huawei, stop apps in the background. In your phone’s settings, allow SlideInk to autostart or run in the background and turn off battery optimization for it." },
       { "q": "How do I turn the handle off for a while?", "a": "Open the SlideInk app and tap Stop SlideInk. The handle disappears from the edge of the screen until you tap Start SlideInk. Your notes stay saved, and widgets work even when SlideInk is turned off." },
-      { "q": "My reminders don't arrive on time.", "a": "Allow notifications for SlideInk and, when asked, enable precise reminders (Alarms & reminders). Battery saver settings can also delay reminders." },
+      { "q": "My reminders don’t arrive on time.", "a": "Allow notifications for SlideInk and, when asked, enable precise reminders (Alarms & reminders). Battery saver settings can also delay reminders." },
       { "q": "How do I quickly snooze or hide a reminder?", "a": "On the reminder card, tap Snooze or swipe the card left. Swipe right to hide it in the bell, or swipe down to hide them all at once. Everything is shown in the guide", "guide": { "url": "/guides/reminder-card/", "text": "How to use the reminder card" } },
-      { "q": "Voice reminders don't work.", "a": "Voice input uses your phone's speech recognition service, for example from Google. Make sure it is installed and enabled." },
+      { "q": "Voice reminders don’t work.", "a": "Voice input uses your phone’s speech recognition service, for example from Google. Make sure it is installed and enabled." },
       { "home": true, "q": "Is SlideInk PRO a subscription?", "a": "No. You buy SlideInk PRO once and nothing is charged again. Notes are free. You need PRO only to create reminders, and you can try that for free for 14 days from your first saved reminder. Existing reminders keep working." },
-      { "home": true, "q": "How do I get SlideInk PRO on a new phone?", "a": "Sign in with the same Google account you used to buy SlideInk PRO. The purchase is restored automatically – you don't pay again." },
+      { "home": true, "q": "How do I get SlideInk PRO on a new phone?", "a": "Sign in with the same Google account you used to buy SlideInk PRO. The purchase is restored automatically – you don’t pay again." },
       { "q": "Are my notes transferred to a new phone?", "a": "Yes, with a backup. In SlideInk, open Backup and save your notes and reminders to a file or to Google Drive. On the new phone, install SlideInk and restore the backup before adding anything new, because restore works only in an empty SlideInk." }
     ]
   },
@@ -170,7 +170,7 @@
     "home_link": "SlideInk Home",
     "eyebrow": "SlideInk",
     "title": "Privacy Policy",
-    "updated": "Last updated: November 23, 2026",
+    "updated": "Last updated: December 6, 2026",
     "intro": "SlideInk is designed to keep your notes, drawings and reminders on your device. The app does not require an account and does not use analytics, advertising, or tracking services.",
     "sections": [
       {
@@ -203,7 +203,7 @@
       {
         "title": "Sharing notes",
         "paragraphs": [
-          "Sharing is initiated only by you. When you choose to share a note, SlideInk may create a temporary PNG or PDF copy in the application cache and pass it to Android's standard sharing interface. The destination is selected by you.",
+          "Sharing is initiated only by you. When you choose to share a note, SlideInk may create a temporary PNG or PDF copy in the application cache and pass it to Android’s standard sharing interface. The destination is selected by you.",
           "SlideInk does not automatically send shared content to the developer."
         ]
       },
@@ -212,7 +212,7 @@
         "paragraphs": [
           "SlideInk uses the Google Play Billing service for purchases such as SlideInk PRO. Purchase processing is handled by Google Play. SlideInk receives the purchase status needed to determine whether PRO access is available.",
           "SlideInk PRO is a one-time purchase with no automatic renewal – it is not a subscription. SlideInk checks your purchases with Google Play to restore PRO, for example after reinstalling the app or on a new device.",
-          "SlideInk does not receive or store your full payment-card details. Information handled by Google Play is subject to Google's own privacy terms and policies."
+          "SlideInk does not receive or store your full payment-card details. Information handled by Google Play is subject to Google’s own privacy terms and policies."
         ]
       },
       {
@@ -231,17 +231,17 @@
           "SlideInk offers an optional automatic backup directly to your own Google Drive. It runs only after you allow access with your Google account and either turn it on in Backup or confirm a restore from Drive in which SlideInk tells you that backups will continue. Backups then go straight from your device to a “SlideInk” folder in your Google Drive. The developer does not run a server for this and never receives your backups, your Google data or access to your account.",
           "SlideInk asks only for per-file access to Google Drive (“drive.file”). It covers only the files SlideInk creates and files you explicitly open or share with SlideInk; SlideInk does not ask you to open or share any other files and has no access to the rest of your Google Drive. SlideInk uses this access only to create the SlideInk folder, upload its backups and check that they arrived complete, list them, download one when you restore it into an empty SlideInk, and remove its own older backups. For this, it reads backup details such as file names, IDs, sizes, dates and checksums. It also reads the email address of the connected Google account to identify which account your backups go to.",
           "A backup is one .slideink file with your saved notes and their images, folders, Library details such as titles and favorites, and your reminders. It also contains locked notes: SlideInk does not encrypt the backup, so a locked note is not encrypted in it either. Each automatic backup carries technical labels that only SlideInk uses: its type, a random installation ID, the device model and checksums. With them, SlideInk keeps sets of backups apart and never removes files that are not its own. When a restore is followed by continued backups, SlideInk takes over the installation ID of the restored backup.",
-          "On your device, SlideInk keeps the email address of the connected account, the IDs of the SlideInk folder and of this installation, the IDs of uploaded backups with their checksums and verification times, and the latest backup error, if any. Its private app storage may also hold the latest backup while it waits to be uploaded. Access is granted through Google Play services on your device; SlideInk holds Google's short-lived access token only in memory and never saves it. SlideInk never writes tokens, account email addresses or Drive file IDs to logs. All Drive requests use encrypted connections (HTTPS).",
+          "On your device, SlideInk keeps the email address of the connected account, the IDs of the SlideInk folder and of this installation, the IDs of uploaded backups with their checksums and verification times, and the latest backup error, if any. Its private app storage may also hold the latest backup while it waits to be uploaded. Access is granted through Google Play services on your device; SlideInk holds Google’s short-lived access token only in memory and never saves it. SlideInk never writes tokens, account email addresses or Drive file IDs to logs. All Drive requests use encrypted connections (HTTPS).",
           "Google receives and stores the backups and their details in your Google Drive. SlideInk does not share Google user data with anyone else, does not sell it and does not use it for advertising, analytics or training AI models. The developer has no access to it.",
-          "After a new backup is verified, SlideInk tries to remove the oldest verified automatic backups of the same installation once there are more of them than it keeps. Turning off the backup to Google Drive stops new uploads and clears the saved connection details from SlideInk; uninstalling SlideInk removes its local app data. Neither removes the backups already in your Google Drive. You can delete them in Google Drive at any time and withdraw SlideInk's access in your Google Account settings (myaccount.google.com/connections).",
-          "SlideInk's use and transfer to any other app of information received from Google APIs will adhere to the Google API Services User Data Policy, including the Limited Use requirements."
+          "After a new backup is verified, SlideInk tries to remove the oldest verified automatic backups of the same installation once there are more of them than it keeps. Turning off the backup to Google Drive stops new uploads and clears the saved connection details from SlideInk; uninstalling SlideInk removes its local app data. Neither removes the backups already in your Google Drive. You can delete them in Google Drive at any time and withdraw SlideInk’s access in your Google Account settings (myaccount.google.com/connections).",
+          "SlideInk’s use and transfer to any other app of information received from Google APIs will adhere to the Google API Services User Data Policy, including the Limited Use requirements."
         ]
       },
       {
         "title": "Data retention and deletion",
         "paragraphs": [
-          "Notes and reminders, including completed reminders, remain on the device until you delete them or uninstall the app. Temporary files created for sharing may remain in the application's cache until they are removed by the app, Android, or by clearing the app cache. Backup files stay where they are stored until you delete them or, for automatic backups, until SlideInk removes them as older versions, including on Google Drive as described above.",
-          "Purchase records processed by Google Play are retained according to Google's policies and your Google account settings."
+          "Notes and reminders, including completed reminders, remain on the device until you delete them or uninstall the app. Temporary files created for sharing may remain in the application’s cache until they are removed by the app, Android, or by clearing the app cache. Backup files stay where they are stored until you delete them or, for automatic backups, until SlideInk removes them as older versions, including on Google Drive as described above.",
+          "Purchase records processed by Google Play are retained according to Google’s policies and your Google account settings."
         ]
       },
       {
@@ -254,7 +254,7 @@
           "scheduling precise alarms so reminders arrive on time;",
           "vibration when a reminder alerts you;",
           "restoring the handle and rescheduling reminders after the device restarts;",
-          "hiding other apps' overlays over SlideInk's own permission and setup screens, for your security;",
+          "hiding other apps’ overlays over SlideInk’s own permission and setup screens, for your security;",
           "using Android’s fingerprint or screen-lock verification to open locked notes; SlideInk does not receive or store your fingerprint or other biometric data;",
           "using Google Play Billing for purchases."
         ],
@@ -263,7 +263,7 @@
       {
         "title": "Third-party services",
         "paragraphs": [
-          "Google Play may process information required for app distribution and purchases, and your device's speech recognition service processes voice input when you use it. These services are governed by their own privacy policies and terms. If you save a backup with a storage service such as Google Drive, that service handles the file under its own terms."
+          "Google Play may process information required for app distribution and purchases, and your device’s speech recognition service processes voice input when you use it. These services are governed by their own privacy policies and terms. If you save a backup with a storage service such as Google Drive, that service handles the file under its own terms."
         ]
       },
       {
@@ -275,7 +275,7 @@
       {
         "title": "This website",
         "paragraphs": [
-          "The slideink.app website is hosted on GitHub Pages. When you visit it, GitHub may process technical data such as your IP address to deliver and protect the site, under GitHub's privacy statement. The website does not use cookies, analytics or trackers; it only remembers the language you choose, in your browser's local storage."
+          "The slideink.app website is hosted on GitHub Pages. When you visit it, GitHub may process technical data such as your IP address to deliver and protect the site, under GitHub’s privacy statement. The website does not use cookies, analytics or trackers; it only remembers the language you choose, in your browser’s local storage."
         ]
       },
       {
