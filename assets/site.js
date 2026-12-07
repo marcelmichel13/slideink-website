@@ -1,4 +1,23 @@
 (() => {
+  // Older browsers (Chrome and Android WebView before 84, for example the Xiaomi browser, and Safari before 14.1)
+  // ignore `gap` in flex rows, so icons and pictures touched their text. Mark them with .no-flex-gap; styles.css then
+  // adds margins instead. Current browsers never get the class, so their layout stays the same.
+  // If the test itself fails, the rest of this file (language picker, menu) must still run.
+  try {
+    const probe = document.createElement('div');
+    probe.style.cssText = 'display:flex;flex-direction:column;row-gap:1px;position:absolute;visibility:hidden';
+    probe.appendChild(document.createElement('div'));
+    probe.appendChild(document.createElement('div'));
+    document.body.appendChild(probe);
+    const flexGap = probe.scrollHeight === 1;
+    document.body.removeChild(probe);
+    if (!flexGap) document.documentElement.classList.add('no-flex-gap');
+  } catch (e) {
+    // Without the test the page keeps its usual layout.
+  }
+})();
+
+(() => {
   // Language picker. Only an explicit choice is remembered; visiting a localized page never
   // changes the saved language, so shared English links keep working for everyone else.
   const storageKey = 'slideink-language';

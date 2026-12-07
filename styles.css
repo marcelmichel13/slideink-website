@@ -1190,3 +1190,41 @@ footer a {
   .hero h1 { margin-bottom: 18px; }
   .hero-actions { margin-top: 22px; }
 }
+
+/* Older browsers ignore `gap` in flex rows (Chrome and Android WebView before 84, Safari before 14.1). site.js marks
+   them with .no-flex-gap on <html>, and these margins take the place of the flex gaps above. The sizes are the same
+   gaps, so keep them in step when a gap changes. Grid gaps work there and need nothing. */
+.no-flex-gap .brand > * + * { margin-left: 11px; }
+.no-flex-gap .header-actions > .language-picker { margin-left: 22px; }
+.no-flex-gap .header-actions > nav > * + * { margin-left: 26px; }
+.no-flex-gap .mobile-menu-panel nav > * + * { margin-top: 2px; }
+/* Wrapping rows: every item gets a right and bottom margin, and the row a negative right and bottom margin of the same
+   size, so the row keeps its width and the space below it (widget card head: 7px - 12px and 8px - 12px). */
+.no-flex-gap .hero-actions { margin-right: -12px; margin-bottom: -12px; }
+.no-flex-gap .hero-actions > * { margin: 0 12px 12px 0; }
+.no-flex-gap .widget-card-head { margin-right: -5px; margin-bottom: -4px; }
+.no-flex-gap .widget-card-head > * { margin: 0 12px 12px 0; }
+.no-flex-gap .widget-tags > * + * { margin-left: 6px; }
+.no-flex-gap .privacy-card > * + * { margin-left: 35px; }
+.no-flex-gap .contact-card > * + * { margin-left: 24px; }
+.no-flex-gap .policy-home > * + * { margin-left: 8px; }
+.no-flex-gap .support-contact > * + * { margin-left: 22px; }
+.no-flex-gap footer > * + * { margin-left: 24px; }
+.no-flex-gap footer div > * + * { margin-left: 20px; }
+.no-flex-gap .faq-item summary::after { margin-left: 16px; }
+.no-flex-gap .guide-steps li > * + * { margin-left: 24px; }
+.no-flex-gap .guides-card > * + * { margin-left: 18px; }
+@media (min-width: 901px) and (max-width: 1040px) {
+  .no-flex-gap .header-actions > .language-picker { margin-left: 14px; }
+  .no-flex-gap .header-actions > nav > * + * { margin-left: 14px; }
+}
+@media (max-width: 600px) {
+  .no-flex-gap .privacy-card > * + * { margin-left: 0; }
+  /* Narrow phones can wrap the text under the icon, so the icon and the text get the row gap as bottom margins too. */
+  .no-flex-gap .contact-card > img { margin: 0 24px 24px 0; }
+  .no-flex-gap .contact-card > .contact-copy { margin: 0 0 24px; }
+  .no-flex-gap .contact-card > .google-play-badge { margin: 10px 0 0; }
+  .no-flex-gap .support-contact > * + * { margin: 22px 0 0; }
+  .no-flex-gap footer > * + * { margin-left: 0; }
+  .no-flex-gap .guide-steps li > * + * { margin-left: 16px; }
+}
