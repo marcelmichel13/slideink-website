@@ -45,7 +45,7 @@
       "lead": "Écrivez, dessinez, saisissez du texte et notez l’essentiel sans quitter l’écran que vous utilisez.",
       "body": "Faites glisser SlideInk depuis le bord du téléphone, écrivez ou dessinez par-dessus n’importe quelle app et tapez vos notes au clavier. Avec SlideInk PRO, transformez vos notes saisies en rappels.",
       "see_slideink": "Comment ça marche",
-      "availability": "Les notes sont gratuites. Essayez les rappels gratuitement pendant 14 jours, puis un achat unique de SlideInk PRO débloque les nouveaux rappels.",
+      "availability": "Les notes sont gratuites. Essayez les rappels gratuitement pendant 30 jours, puis un achat unique de SlideInk PRO débloque les nouveaux rappels.",
       "video_label": "Démonstration de SlideInk : le panneau de dessin glisse au-dessus de l’écran d’accueil Android, puis un trait jaune et une phrase y sont écrits à la main. Ensuite, « Appeler maman » est saisi au clavier, la cloche programme un rappel pour ce soir à 19:00, et à 19:00 la carte du rappel s’affiche.",
       "video_text": "Notes et rappels – d’un simple glissement",
       "video_pause": "Mettre l’animation en pause",
@@ -73,7 +73,7 @@
     },
     "reminders": {
       "title": "Rappels",
-      "description": "Créez des rappels à partir d’une note saisie ou d’un widget de l’écran d’accueil, qui permet aussi de les dicter. Répétez-les chaque jour, semaine, mois ou année ; le mode Réunion les met en sourdine de 1 à 4 heures. La création de rappels est gratuite pendant 14 jours à partir du premier rappel enregistré, puis un achat unique de SlideInk PRO la débloque. Ce n’est pas un abonnement.",
+      "description": "Créez des rappels à partir d’une note saisie ou d’un widget de l’écran d’accueil, qui permet aussi de les dicter. Répétez-les chaque jour, semaine, mois ou année ; le mode Réunion les met en sourdine de 1 à 4 heures. La création de rappels est gratuite pendant 30 jours à partir du premier rappel enregistré, puis un achat unique de SlideInk PRO la débloque. Ce n’est pas un abonnement.",
       "cards": [
         { "title": "Directement depuis votre note", "description": "Écrivez ce que vous ne devez pas oublier et touchez la cloche. Choisissez Ce soir, Demain, 15 min ou votre propre date et heure.", "alt": "La note saisie « Acheter des tomates en rentrant » par-dessus une recette avec des heures de rappel rapides et une date et une heure personnalisées" },
         { "title": "Une carte par-dessus l’application utilisée", "description": "Au bon moment, le rappel apparaît par-dessus ce que vous faites. Balayez vers la gauche pour le reporter, vers la droite pour le masquer dans la cloche, ou vers le bas pour les masquer tous d’un coup.", "alt": "La carte de rappel « Acheter des tomates en rentrant » par-dessus la recette avec Reporter et Terminé" }
@@ -83,7 +83,7 @@
       "eyebrow": "SLIDEINK PRO",
       "section_eyebrow": "WIDGETS",
       "title": "Notes et rappels depuis l’écran d’accueil.",
-      "description": "Ajoutez un widget SlideInk et commencez une note ou un rappel en un geste. Les widgets fonctionnent même lorsque SlideInk est désactivé. Les widgets de notes sont gratuits. La création de nouveaux rappels est gratuite pendant 14 jours à compter de l’enregistrement de votre premier rappel ; ensuite, elle nécessite SlideInk PRO. Les rappels déjà enregistrés continuent de fonctionner.",
+      "description": "Ajoutez un widget SlideInk et commencez une note ou un rappel en un geste. Les widgets fonctionnent même lorsque SlideInk est désactivé. Les widgets de notes sont gratuits. La création de nouveaux rappels est gratuite pendant 30 jours à compter de l’enregistrement de votre premier rappel ; ensuite, elle nécessite SlideInk PRO. Les rappels déjà enregistrés continuent de fonctionner.",
       "size_label": "Taille",
       "free_label": "Gratuit",
       "how_title": "Ajouter un widget",
@@ -163,7 +163,7 @@
       { "q": "Mes rappels n’arrivent pas à l’heure.", "a": "Autorisez les notifications de SlideInk et, lorsque c’est demandé, activez les rappels précis (Alarmes et rappels). Le mode économie de batterie peut aussi retarder les rappels." },
       { "q": "Comment reporter ou masquer rapidement un rappel ?", "a": "Sur la carte de rappel, touchez Reporter ou balayez la carte vers la gauche. Un balayage vers la droite le masque dans la cloche, un balayage vers le bas les masque tous d’un coup. Tout est expliqué dans le guide", "guide": { "url": "/fr/guides/carte-de-rappel/", "text": "Comment utiliser la carte de rappel" } },
       { "q": "Les rappels vocaux ne fonctionnent pas.", "a": "La saisie vocale utilise le service de reconnaissance vocale de votre téléphone, par exemple celui de Google. Vérifiez qu’il est installé et activé." },
-      { "home": true, "q": "SlideInk PRO est-il un abonnement ?", "a": "Non. Vous achetez SlideInk PRO une seule fois et rien n’est facturé ensuite. Les notes sont gratuites. PRO sert uniquement à créer des rappels, et vous pouvez l’essayer gratuitement pendant 14 jours à partir du premier rappel enregistré. Les rappels déjà enregistrés continuent de fonctionner." },
+      { "home": true, "q": "SlideInk PRO est-il un abonnement ?", "a": "Non. Vous achetez SlideInk PRO une seule fois et rien n’est facturé ensuite. Les notes sont gratuites. PRO sert uniquement à créer des rappels, et vous pouvez l’essayer gratuitement pendant 30 jours à partir du premier rappel enregistré. Les rappels déjà enregistrés continuent de fonctionner." },
       { "home": true, "q": "Comment obtenir SlideInk PRO sur un nouveau téléphone ?", "a": "Connectez-vous avec le même compte Google que celui utilisé pour acheter SlideInk PRO. L’achat est restauré automatiquement : vous ne payez pas une seconde fois." },
       { "q": "Mes notes sont-elles transférées vers un nouveau téléphone ?", "a": "Oui, avec une sauvegarde. Dans SlideInk, ouvrez Sauvegarde et enregistrez vos notes et rappels dans un fichier ou sur Google Drive. Sur le nouveau téléphone, installez SlideInk et restaurez la sauvegarde avant d’ajouter quoi que ce soit, car la restauration ne fonctionne que dans un SlideInk vide." }
     ]

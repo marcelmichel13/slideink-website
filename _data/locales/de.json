@@ -45,7 +45,7 @@
       "lead": "Schreiben, zeichnen und tippen Sie Wichtiges auf, ohne den aktuellen Bildschirm zu verlassen.",
       "body": "Ziehen Sie SlideInk seitlich hervor, schreiben oder zeichnen Sie über jeder App und tippen Sie Notizen per Tastatur. Mit SlideInk PRO werden getippte Notizen zu Erinnerungen.",
       "see_slideink": "So funktioniert’s",
-      "availability": "Notizen sind kostenlos. Erinnerungen testen Sie 14 Tage lang kostenlos, danach schaltet ein einmaliger Kauf von SlideInk PRO neue Erinnerungen frei.",
+      "availability": "Notizen sind kostenlos. Erinnerungen testen Sie 30 Tage lang kostenlos, danach schaltet ein einmaliger Kauf von SlideInk PRO neue Erinnerungen frei.",
       "video_label": "SlideInk-Demo: Die Zeichenfläche gleitet über den Android-Startbildschirm, dann werden ein gelber Strich und ein Satz von Hand darauf geschrieben. Danach wird „Mama anrufen“ auf der Tastatur getippt, über die Glocke wird eine Erinnerung für heute Abend um 19:00 Uhr eingestellt, und um 19:00 Uhr erscheint die Erinnerungskarte.",
       "video_text": "Notizen und Erinnerungen – einfach hervorziehen",
       "video_pause": "Animation pausieren",
@@ -73,7 +73,7 @@
     },
     "reminders": {
       "title": "Erinnerungen",
-      "description": "Erstellen Sie Erinnerungen aus einer getippten Notiz oder über ein Widget auf dem Startbildschirm – dort auch per Spracheingabe. Wiederholen Sie sie täglich, wöchentlich, monatlich oder jährlich; der Modus Besprechung schaltet sie für 1 bis 4 Stunden stumm. Das Erstellen von Erinnerungen ist ab Ihrer ersten gespeicherten Erinnerung 14 Tage lang kostenlos, danach schaltet es ein einmaliger Kauf von SlideInk PRO frei. Es ist kein Abo.",
+      "description": "Erstellen Sie Erinnerungen aus einer getippten Notiz oder über ein Widget auf dem Startbildschirm – dort auch per Spracheingabe. Wiederholen Sie sie täglich, wöchentlich, monatlich oder jährlich; der Modus Besprechung schaltet sie für 1 bis 4 Stunden stumm. Das Erstellen von Erinnerungen ist ab Ihrer ersten gespeicherten Erinnerung 30 Tage lang kostenlos, danach schaltet es ein einmaliger Kauf von SlideInk PRO frei. Es ist kein Abo.",
       "cards": [
         { "title": "Direkt aus Ihrer Notiz", "description": "Tippen Sie, was Sie nicht vergessen dürfen, und tippen Sie auf die Glocke. Wählen Sie Abends, Morgen, 15 Minuten oder ein eigenes Datum mit Uhrzeit.", "alt": "Die getippte Notiz „Auf dem Heimweg Tomaten kaufen“ über einer Rezeptseite mit schnellen Erinnerungszeiten und eigenem Datum mit Uhrzeit" },
         { "title": "Eine Karte über der App, die Sie gerade nutzen", "description": "Zur richtigen Zeit erscheint die Erinnerung über dem, was Sie gerade tun. Wischen Sie nach links, um sie zurückzustellen, nach rechts, um sie in der Glocke auszublenden, oder nach unten, um alle auf einmal auszublenden.", "alt": "Die Erinnerungskarte „Auf dem Heimweg Tomaten kaufen“ über der Rezeptseite mit Später und Erledigt" }
@@ -83,7 +83,7 @@
       "eyebrow": "SLIDEINK PRO",
       "section_eyebrow": "WIDGETS",
       "title": "Notizen und Erinnerungen vom Startbildschirm.",
-      "description": "Fügen Sie ein SlideInk-Widget hinzu und beginnen Sie eine Notiz oder Erinnerung mit einem Fingertipp. Widgets funktionieren auch, wenn SlideInk ausgeschaltet ist. Notiz-Widgets sind kostenlos. Das Erstellen neuer Erinnerungen ist ab dem Speichern Ihrer ersten Erinnerung 14 Tage lang kostenlos; danach benötigen Sie dafür SlideInk PRO. Bereits gespeicherte Erinnerungen funktionieren weiterhin.",
+      "description": "Fügen Sie ein SlideInk-Widget hinzu und beginnen Sie eine Notiz oder Erinnerung mit einem Fingertipp. Widgets funktionieren auch, wenn SlideInk ausgeschaltet ist. Notiz-Widgets sind kostenlos. Das Erstellen neuer Erinnerungen ist ab dem Speichern Ihrer ersten Erinnerung 30 Tage lang kostenlos; danach benötigen Sie dafür SlideInk PRO. Bereits gespeicherte Erinnerungen funktionieren weiterhin.",
       "size_label": "Größe",
       "free_label": "Kostenlos",
       "how_title": "So fügen Sie ein Widget hinzu",
@@ -163,7 +163,7 @@
       { "q": "Meine Erinnerungen kommen nicht pünktlich.", "a": "Erlauben Sie Benachrichtigungen für SlideInk und aktivieren Sie bei Nachfrage genaue Erinnerungen (Wecker & Erinnerungen). Auch Energiesparmodi können Erinnerungen verzögern." },
       { "q": "Wie stelle ich eine Erinnerung schnell zurück oder blende sie aus?", "a": "Tippen Sie auf der Erinnerungskarte auf Später oder wischen Sie die Karte nach links. Mit einem Wischen nach rechts blenden Sie sie in der Glocke aus, mit einem Wischen nach unten alle auf einmal. Alles zeigt die Anleitung", "guide": { "url": "/de/anleitungen/erinnerungskarte/", "text": "So nutzen Sie die Erinnerungskarte" } },
       { "q": "Spracherinnerungen funktionieren nicht.", "a": "Die Spracheingabe nutzt den Spracherkennungsdienst Ihres Telefons, zum Beispiel von Google. Prüfen Sie, ob er installiert und aktiviert ist." },
-      { "home": true, "q": "Ist SlideInk PRO ein Abo?", "a": "Nein. Sie kaufen SlideInk PRO einmal, danach wird nichts mehr berechnet. Notizen sind kostenlos. PRO brauchen Sie nur zum Erstellen von Erinnerungen, und das können Sie ab Ihrer ersten gespeicherten Erinnerung 14 Tage lang kostenlos testen. Bereits gespeicherte Erinnerungen funktionieren weiterhin." },
+      { "home": true, "q": "Ist SlideInk PRO ein Abo?", "a": "Nein. Sie kaufen SlideInk PRO einmal, danach wird nichts mehr berechnet. Notizen sind kostenlos. PRO brauchen Sie nur zum Erstellen von Erinnerungen, und das können Sie ab Ihrer ersten gespeicherten Erinnerung 30 Tage lang kostenlos testen. Bereits gespeicherte Erinnerungen funktionieren weiterhin." },
       { "home": true, "q": "Wie bekomme ich SlideInk PRO auf einem neuen Telefon?", "a": "Melden Sie sich mit demselben Google-Konto an, mit dem Sie SlideInk PRO gekauft haben. Der Kauf wird automatisch wiederhergestellt – Sie zahlen nicht erneut." },
       { "q": "Werden meine Notizen auf ein neues Telefon übertragen?", "a": "Ja, mit einer Sicherung. Öffnen Sie in SlideInk die Sicherung und speichern Sie Notizen und Erinnerungen in einer Datei oder in Google Drive. Installieren Sie SlideInk auf dem neuen Telefon und stellen Sie die Sicherung wieder her, bevor Sie etwas Neues hinzufügen, denn die Wiederherstellung funktioniert nur in einem leeren SlideInk." }
     ]

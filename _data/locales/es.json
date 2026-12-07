@@ -45,7 +45,7 @@
       "lead": "Escribe, dibuja, teclea y guarda lo importante sin salir de la pantalla que estás usando.",
       "body": "Desliza SlideInk desde el lateral del teléfono, escribe o dibuja sobre cualquier app y teclea notas. Con SlideInk PRO, convierte tus notas escritas en recordatorios.",
       "see_slideink": "Cómo funciona",
-      "availability": "Las notas son gratis. Prueba los recordatorios gratis durante 14 días; después, una compra única de SlideInk PRO desbloquea los nuevos recordatorios.",
+      "availability": "Las notas son gratis. Prueba los recordatorios gratis durante 30 días; después, una compra única de SlideInk PRO desbloquea los nuevos recordatorios.",
       "video_label": "Demostración de SlideInk: el panel de dibujo se desliza sobre la pantalla de inicio de Android y en él se escriben a mano un trazo amarillo y una frase. Después se escribe «Llamar a mamá» con el teclado, con la campana se programa un recordatorio para esta noche a las 19:00 y a las 19:00 aparece la tarjeta del recordatorio.",
       "video_text": "Notas y recordatorios – basta con deslizar",
       "video_pause": "Pausar la animación",
@@ -73,7 +73,7 @@
     },
     "reminders": {
       "title": "Recordatorios",
-      "description": "Crea recordatorios desde una nota escrita o desde un widget de la pantalla de inicio, donde también puedes dictarlos. Repítelos cada día, semana, mes o año, y el modo Reunión los silencia de 1 a 4 horas. Crear recordatorios es gratis durante 14 días desde que guardas el primero; después, lo desbloquea una compra única de SlideInk PRO. No es una suscripción.",
+      "description": "Crea recordatorios desde una nota escrita o desde un widget de la pantalla de inicio, donde también puedes dictarlos. Repítelos cada día, semana, mes o año, y el modo Reunión los silencia de 1 a 4 horas. Crear recordatorios es gratis durante 30 días desde que guardas el primero; después, lo desbloquea una compra única de SlideInk PRO. No es una suscripción.",
       "cards": [
         { "title": "Directamente desde tu nota", "description": "Escribe lo que no puedes olvidar y toca la campana. Elige Esta noche, Mañana, 15 minutos o tu propia fecha y hora.", "alt": "La nota escrita «Comprar tomates de camino a casa» sobre una página de receta con horas rápidas de recordatorio y fecha y hora personalizadas" },
         { "title": "Una tarjeta sobre la app que estás usando", "description": "En el momento justo, el recordatorio aparece sobre lo que estés haciendo. Desliza a la izquierda para posponerlo, a la derecha para ocultarlo en la campana o hacia abajo para ocultarlos todos a la vez.", "alt": "La tarjeta de recordatorio «Comprar tomates de camino a casa» sobre la página de la receta con Posponer y Hecho" }
@@ -83,7 +83,7 @@
       "eyebrow": "SLIDEINK PRO",
       "section_eyebrow": "WIDGETS",
       "title": "Notas y recordatorios desde la pantalla de inicio.",
-      "description": "Añade un widget de SlideInk y empieza una nota o un recordatorio con un toque. Los widgets funcionan incluso cuando SlideInk está desactivado. Los widgets de notas son gratis. Crear nuevos recordatorios es gratis durante 14 días desde que guardas tu primer recordatorio; después necesitas SlideInk PRO para crearlos. Los recordatorios ya guardados siguen funcionando.",
+      "description": "Añade un widget de SlideInk y empieza una nota o un recordatorio con un toque. Los widgets funcionan incluso cuando SlideInk está desactivado. Los widgets de notas son gratis. Crear nuevos recordatorios es gratis durante 30 días desde que guardas tu primer recordatorio; después necesitas SlideInk PRO para crearlos. Los recordatorios ya guardados siguen funcionando.",
       "size_label": "Tamaño",
       "free_label": "Gratis",
       "how_title": "Cómo añadir un widget",
@@ -163,7 +163,7 @@
       { "q": "Mis recordatorios no llegan a tiempo.", "a": "Permite las notificaciones de SlideInk y, cuando te lo pida, activa los recordatorios exactos (Alarmas y recordatorios). El ahorro de batería también puede retrasarlos." },
       { "q": "¿Cómo pospongo u oculto rápido un recordatorio?", "a": "En la tarjeta del recordatorio, toca Posponer o desliza la tarjeta hacia la izquierda. Deslizándola hacia la derecha lo ocultas en la campana y hacia abajo los ocultas todos a la vez. Todo se explica en la guía", "guide": { "url": "/es/guias/tarjeta-del-recordatorio/", "text": "Cómo usar la tarjeta del recordatorio" } },
       { "q": "Los recordatorios por voz no funcionan.", "a": "La entrada de voz usa el servicio de reconocimiento de voz del teléfono, por ejemplo el de Google. Comprueba que esté instalado y activado." },
-      { "home": true, "q": "¿SlideInk PRO es una suscripción?", "a": "No. Compras SlideInk PRO una sola vez y no se te vuelve a cobrar. Las notas son gratis. Solo necesitas PRO para crear recordatorios, y puedes probarlo gratis durante 14 días desde que guardas el primero. Los recordatorios ya guardados siguen funcionando." },
+      { "home": true, "q": "¿SlideInk PRO es una suscripción?", "a": "No. Compras SlideInk PRO una sola vez y no se te vuelve a cobrar. Las notas son gratis. Solo necesitas PRO para crear recordatorios, y puedes probarlo gratis durante 30 días desde que guardas el primero. Los recordatorios ya guardados siguen funcionando." },
       { "home": true, "q": "¿Cómo consigo SlideInk PRO en un teléfono nuevo?", "a": "Inicia sesión con la misma cuenta de Google con la que compraste SlideInk PRO. La compra se restaura automáticamente; no vuelves a pagar." },
       { "q": "¿Se transfieren mis notas a un teléfono nuevo?", "a": "Sí, con una copia de seguridad. En SlideInk, abre Copia de seguridad y guarda tus notas y recordatorios en un archivo o en Google Drive. En el teléfono nuevo, instala SlideInk y restaura la copia antes de añadir nada, porque la restauración solo funciona en un SlideInk vacío." }
     ]

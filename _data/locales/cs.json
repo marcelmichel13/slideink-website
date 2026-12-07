@@ -45,7 +45,7 @@
       "lead": "Pište, kreslete, zadávejte text a zachyťte to podstatné bez opuštění aktuální obrazovky.",
       "body": "Vysuňte SlideInk z boku telefonu, pište nebo kreslete nad libovolnou aplikací a zadávejte poznámky na klávesnici. Se SlideInk PRO z napsaných poznámek vytvoříte připomínky.",
       "see_slideink": "Jak to funguje",
-      "availability": "Poznámky jsou zdarma. Připomínky si 14 dní vyzkoušíte zdarma, potom nové připomínky odemkne jednorázový nákup SlideInk PRO.",
+      "availability": "Poznámky jsou zdarma. Připomínky si 30 dní vyzkoušíte zdarma, potom nové připomínky odemkne jednorázový nákup SlideInk PRO.",
       "video_label": "Ukázka SlideInk: kreslicí plocha se vysune přes domovskou obrazovku Androidu a rukou se na ni napíše žlutý tah a věta. Potom se na klávesnici napíše „Zavolat mámě“, přes zvoneček se nastaví připomínka na dnešní večer v 19:00 a v 19:00 se ukáže karta připomínky.",
       "video_text": "Poznámky a připomínky – stačí vysunout",
       "video_pause": "Pozastavit animaci",
@@ -73,7 +73,7 @@
     },
     "reminders": {
       "title": "Připomínky",
-      "description": "Připomínku vytvoříte z napsané poznámky nebo z widgetu na ploše, kde ji můžete i nadiktovat. Opakovat se může každý den, týden, měsíc nebo rok a režim Schůzka připomínky na 1 až 4 hodiny ztiší. Vytváření připomínek je zdarma 14 dní od první uložené připomínky, potom ho odemkne jednorázový nákup SlideInk PRO. Nejde o předplatné.",
+      "description": "Připomínku vytvoříte z napsané poznámky nebo z widgetu na ploše, kde ji můžete i nadiktovat. Opakovat se může každý den, týden, měsíc nebo rok a režim Schůzka připomínky na 1 až 4 hodiny ztiší. Vytváření připomínek je zdarma 30 dní od první uložené připomínky, potom ho odemkne jednorázový nákup SlideInk PRO. Nejde o předplatné.",
       "cards": [
         { "title": "Přímo z poznámky", "description": "Napište, na co nesmíte zapomenout, a klepněte na zvonek. Vyberte Večer, Zítra, 15 minut nebo vlastní datum a čas.", "alt": "Napsaná poznámka „Koupit rajčata cestou domů“ nad receptem s rychlými časy připomínky a volbou vlastního data a času" },
         { "title": "Karta nad aplikací, kterou právě používáte", "description": "Ve správnou chvíli vyskočí připomínka nad tím, co právě děláte. Přejetím doleva ji odložíte, doprava ji skryjete do zvonečku a přejetím dolů tam skryjete všechny najednou.", "alt": "Karta připomínky „Koupit rajčata cestou domů“ nad stránkou s receptem s tlačítky Odložit a Hotovo" }
@@ -83,7 +83,7 @@
       "eyebrow": "SLIDEINK PRO",
       "section_eyebrow": "WIDGETY",
       "title": "Poznámky a připomínky z domovské obrazovky.",
-      "description": "Přidejte si widget SlideInk a začněte poznámku nebo připomínku jedním klepnutím. Widgety fungují, i když je SlideInk vypnutý. Widgety poznámek jsou zdarma. Vytváření nových připomínek je zdarma po dobu 14 dní od uložení první připomínky; poté vyžaduje SlideInk PRO. Již uložené připomínky fungují dál.",
+      "description": "Přidejte si widget SlideInk a začněte poznámku nebo připomínku jedním klepnutím. Widgety fungují, i když je SlideInk vypnutý. Widgety poznámek jsou zdarma. Vytváření nových připomínek je zdarma po dobu 30 dní od uložení první připomínky; poté vyžaduje SlideInk PRO. Již uložené připomínky fungují dál.",
       "size_label": "Velikost",
       "free_label": "Zdarma",
       "how_title": "Jak přidat widget",
@@ -163,7 +163,7 @@
       { "q": "Připomínky nepřicházejí včas.", "a": "Povolte SlideInk oznámení a když vás požádá, zapněte přesné připomínky (Budíky a připomenutí). Připomínky může zpozdit i spořič baterie." },
       { "q": "Jak rychle odložím nebo skryji připomínku?", "a": "Na kartě připomínky klepněte na Odložit nebo po kartě přejeďte doleva. Přejetím doprava ji skryjete do zvonečku a přejetím dolů skryjete všechny najednou. Vše ukazuje návod", "guide": { "url": "/cs/navody/karta-pripominky/", "text": "Jak pracovat s kartou připomínky" } },
       { "q": "Hlasové připomínky nefungují.", "a": "Hlasové zadávání používá službu rozpoznávání řeči ve vašem telefonu, například od společnosti Google. Zkontrolujte, zda je nainstalovaná a zapnutá." },
-      { "home": true, "q": "Je SlideInk PRO předplatné?", "a": "Ne. SlideInk PRO koupíte jednou a nic se neplatí opakovaně. Poznámky jsou zdarma. PRO potřebujete jen k vytváření připomínek a 14 dní od první uložené připomínky si ho můžete vyzkoušet zdarma. Již uložené připomínky fungují dál." },
+      { "home": true, "q": "Je SlideInk PRO předplatné?", "a": "Ne. SlideInk PRO koupíte jednou a nic se neplatí opakovaně. Poznámky jsou zdarma. PRO potřebujete jen k vytváření připomínek a 30 dní od první uložené připomínky si ho můžete vyzkoušet zdarma. Již uložené připomínky fungují dál." },
       { "home": true, "q": "Jak získám SlideInk PRO v novém telefonu?", "a": "Přihlaste se stejným účtem Google, kterým jste SlideInk PRO koupili. PRO se vám zpřístupní automaticky a nemusíte ho kupovat znovu." },
       { "q": "Přenesou se moje poznámky do nového telefonu?", "a": "Ano, pomocí zálohy. Ve SlideInku otevřete Zálohování a uložte poznámky a připomínky do souboru nebo na Disk Google. V novém telefonu nainstalujte SlideInk a zálohu obnovte dřív, než přidáte něco nového, protože obnova funguje jen v prázdném SlideInku." }
     ]

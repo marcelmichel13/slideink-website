@@ -45,7 +45,7 @@
       "lead": "Pisz, rysuj, wpisuj tekst i zapisuj to, co ważne, bez opuszczania aktualnego ekranu.",
       "body": "Wysuń SlideInk z boku telefonu, pisz lub rysuj nad dowolną aplikacją i wpisuj notatki z klawiatury. Z SlideInk PRO zamienisz wpisane notatki w przypomnienia.",
       "see_slideink": "Jak to działa",
-      "availability": "Notatki są bezpłatne. Przypomnienia wypróbujesz bezpłatnie przez 14 dni, potem nowe przypomnienia odblokowuje jednorazowy zakup SlideInk PRO.",
+      "availability": "Notatki są bezpłatne. Przypomnienia wypróbujesz bezpłatnie przez 30 dni, potem nowe przypomnienia odblokowuje jednorazowy zakup SlideInk PRO.",
       "video_label": "Demonstracja SlideInk: panel rysowania wysuwa się nad ekran główny Androida, a potem odręcznie powstaje na nim żółta linia i zdanie. Następnie na klawiaturze zostaje wpisane „Zadzwonić do mamy”, dzwonek ustawia przypomnienie na dziś wieczorem na 19:00, a o 19:00 pojawia się karta przypomnienia.",
       "video_text": "Notatki i przypomnienia – wystarczy wysunąć",
       "video_pause": "Wstrzymaj animację",
@@ -73,7 +73,7 @@
     },
     "reminders": {
       "title": "Przypomnienia",
-      "description": "Przypomnienie utworzysz z wpisanej notatki albo z widżetu na ekranie głównym, w którym możesz je też podyktować. Może się powtarzać codziennie, co tydzień, co miesiąc lub co rok, a tryb Spotkanie wycisza przypomnienia na 1 do 4 godzin. Tworzenie przypomnień jest bezpłatne przez 14 dni od zapisania pierwszego przypomnienia, potem odblokowuje je jednorazowy zakup SlideInk PRO. To nie jest subskrypcja.",
+      "description": "Przypomnienie utworzysz z wpisanej notatki albo z widżetu na ekranie głównym, w którym możesz je też podyktować. Może się powtarzać codziennie, co tydzień, co miesiąc lub co rok, a tryb Spotkanie wycisza przypomnienia na 1 do 4 godzin. Tworzenie przypomnień jest bezpłatne przez 30 dni od zapisania pierwszego przypomnienia, potem odblokowuje je jednorazowy zakup SlideInk PRO. To nie jest subskrypcja.",
       "cards": [
         { "title": "Prosto z notatki", "description": "Wpisz, o czym nie możesz zapomnieć, i dotknij dzwonka. Wybierz Wieczorem, Jutro, 15 minut albo własną datę i godzinę.", "alt": "Wpisana notatka „Kupić pomidory w drodze do domu” nad stroną z przepisem z szybkimi godzinami przypomnienia i własną datą i godziną" },
         { "title": "Karta nad aplikacją, której używasz", "description": "We właściwej chwili przypomnienie pojawi się nad tym, co właśnie robisz. Przesuń w lewo, aby je odłożyć, w prawo, aby ukryć je w dzwonku, albo w dół, aby ukryć wszystkie naraz.", "alt": "Karta przypomnienia „Kupić pomidory w drodze do domu” nad stroną z przepisem z przyciskami Odłóż i Gotowe" }
@@ -83,7 +83,7 @@
       "eyebrow": "SLIDEINK PRO",
       "section_eyebrow": "WIDŻETY",
       "title": "Notatki i przypomnienia prosto z ekranu głównego.",
-      "description": "Dodaj widżet SlideInk i zacznij notatkę lub przypomnienie jednym dotknięciem. Widżety działają także wtedy, gdy SlideInk jest wyłączony. Widżety notatek są bezpłatne. Tworzenie nowych przypomnień jest bezpłatne przez 14 dni od zapisania pierwszego przypomnienia; potem wymaga SlideInk PRO. Zapisane wcześniej przypomnienia nadal działają.",
+      "description": "Dodaj widżet SlideInk i zacznij notatkę lub przypomnienie jednym dotknięciem. Widżety działają także wtedy, gdy SlideInk jest wyłączony. Widżety notatek są bezpłatne. Tworzenie nowych przypomnień jest bezpłatne przez 30 dni od zapisania pierwszego przypomnienia; potem wymaga SlideInk PRO. Zapisane wcześniej przypomnienia nadal działają.",
       "size_label": "Rozmiar",
       "free_label": "Za darmo",
       "how_title": "Jak dodać widżet",
@@ -163,7 +163,7 @@
       { "q": "Przypomnienia nie przychodzą na czas.", "a": "Zezwól SlideInk na powiadomienia i, gdy aplikacja poprosi, włącz dokładne przypomnienia (Alarmy i przypomnienia). Przypomnienia może opóźniać także oszczędzanie baterii." },
       { "q": "Jak szybko odłożyć albo ukryć przypomnienie?", "a": "Na karcie przypomnienia dotknij Odłóż albo przesuń kartę w lewo. Przesunięciem w prawo ukryjesz je w dzwonku, a przesunięciem w dół ukryjesz wszystkie naraz. Wszystko pokazuje poradnik", "guide": { "url": "/pl/poradniki/karta-przypomnienia/", "text": "Jak korzystać z karty przypomnienia" } },
       { "q": "Przypomnienia głosowe nie działają.", "a": "Wprowadzanie głosowe korzysta z usługi rozpoznawania mowy w telefonie, na przykład od Google. Sprawdź, czy jest zainstalowana i włączona." },
-      { "home": true, "q": "Czy SlideInk PRO to subskrypcja?", "a": "Nie. SlideInk PRO kupujesz raz i nic nie jest pobierane ponownie. Notatki są bezpłatne. PRO jest potrzebne tylko do tworzenia przypomnień i przez 14 dni od zapisania pierwszego przypomnienia możesz je wypróbować bezpłatnie. Zapisane wcześniej przypomnienia nadal działają." },
+      { "home": true, "q": "Czy SlideInk PRO to subskrypcja?", "a": "Nie. SlideInk PRO kupujesz raz i nic nie jest pobierane ponownie. Notatki są bezpłatne. PRO jest potrzebne tylko do tworzenia przypomnień i przez 30 dni od zapisania pierwszego przypomnienia możesz je wypróbować bezpłatnie. Zapisane wcześniej przypomnienia nadal działają." },
       { "home": true, "q": "Jak uzyskać SlideInk PRO na nowym telefonie?", "a": "Zaloguj się na to samo konto Google, którym kupiłeś SlideInk PRO. Zakup zostanie przywrócony automatycznie – nie płacisz ponownie." },
       { "q": "Czy moje notatki zostaną przeniesione na nowy telefon?", "a": "Tak, za pomocą kopii zapasowej. W SlideInk otwórz Kopię zapasową i zapisz notatki oraz przypomnienia w pliku lub na Dysku Google. Na nowym telefonie zainstaluj SlideInk i przywróć kopię, zanim dodasz cokolwiek nowego, ponieważ przywracanie działa tylko w pustym SlideInk." }
     ]

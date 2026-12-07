@@ -60,7 +60,7 @@ Repozitár je **verejný**. GitHub Pages zostavuje web Jekyllom z vetvy `main` n
   Existujúce texty widgetov kvôli tomu nemeň.
 - **Fakty o appke** píš iba overené v kóde vydanej verzie. Dnes platí:
   - poznámky sú zadarmo;
-  - vytváranie pripomienok je zadarmo 14 dní od prvej uloženej pripomienky, potom ho odomkne jednorazový nákup
+  - vytváranie pripomienok je zadarmo 30 dní od prvej uloženej pripomienky, potom ho odomkne jednorazový nákup
     SlideInk PRO;
   - PRO nie je predplatné a uložené pripomienky fungujú ďalej.
 - **Zásady ochrany súkromia sú záväzné** a Google ich číta pri overovaní značky.

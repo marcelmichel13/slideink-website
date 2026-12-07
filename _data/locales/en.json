@@ -45,7 +45,7 @@
       "lead": "Write, draw, type, and capture what matters without leaving the screen you’re using.",
       "body": "Slide out SlideInk from the side of your phone, write or draw over any app and type notes with the keyboard. With SlideInk PRO, turn typed notes into reminders.",
       "see_slideink": "How it works",
-      "availability": "Notes are free. Try reminders free for 14 days; after that, a one-time SlideInk PRO purchase unlocks new reminders.",
+      "availability": "Notes are free. Try reminders free for 30 days; after that, a one-time SlideInk PRO purchase unlocks new reminders.",
       "video_label": "SlideInk demo: the drawing panel slides out over the Android home screen, then a yellow stroke and a sentence are written on it by hand. Next, “Call Mom” is typed on the keyboard, the bell sets a reminder for this evening at 7:00 PM, and at 7:00 PM the reminder card appears.",
       "video_text": "Your notes and reminders – one slide away",
       "video_pause": "Pause animation",
@@ -73,7 +73,7 @@
     },
     "reminders": {
       "title": "Reminders",
-      "description": "Create reminders from typed notes or from a home screen widget, where you can also dictate them. Repeat them every day, week, month or year, and Meeting mode keeps them quiet for 1 to 4 hours. Creating reminders is free for 14 days from your first saved reminder; after that, a one-time SlideInk PRO purchase unlocks it. It is not a subscription.",
+      "description": "Create reminders from typed notes or from a home screen widget, where you can also dictate them. Repeat them every day, week, month or year, and Meeting mode keeps them quiet for 1 to 4 hours. Creating reminders is free for 30 days from your first saved reminder; after that, a one-time SlideInk PRO purchase unlocks it. It is not a subscription.",
       "cards": [
         { "title": "Straight from your note", "description": "Type what you must not forget and tap the bell. Pick Evening, Tomorrow, 15 minutes or your own date and time.", "alt": "The typed note “Buy tomatoes on the way home” over a recipe page with quick reminder times and a custom date and time" },
         { "title": "A card over the app you are using", "description": "At the right time, the reminder pops up over whatever you are doing. Swipe left to snooze it, right to hide it in the bell, or down to hide all reminders at once.", "alt": "The reminder card “Buy tomatoes on the way home” over the recipe page with Snooze and Done" }
@@ -83,7 +83,7 @@
       "eyebrow": "SLIDEINK PRO",
       "section_eyebrow": "WIDGETS",
       "title": "Notes and reminders from your home screen.",
-      "description": "Add a SlideInk widget and start a note or a reminder with one tap. Widgets work even when SlideInk is turned off. Note widgets are free. Creating new reminders is free for 14 days from the day you save your first reminder; after that, it requires SlideInk PRO. Existing reminders keep working.",
+      "description": "Add a SlideInk widget and start a note or a reminder with one tap. Widgets work even when SlideInk is turned off. Note widgets are free. Creating new reminders is free for 30 days from the day you save your first reminder; after that, it requires SlideInk PRO. Existing reminders keep working.",
       "size_label": "Size",
       "free_label": "Free",
       "how_title": "How to add a widget",
@@ -163,7 +163,7 @@
       { "q": "My reminders don’t arrive on time.", "a": "Allow notifications for SlideInk and, when asked, enable precise reminders (Alarms & reminders). Battery saver settings can also delay reminders." },
       { "q": "How do I quickly snooze or hide a reminder?", "a": "On the reminder card, tap Snooze or swipe the card left. Swipe right to hide it in the bell, or swipe down to hide them all at once. Everything is shown in the guide", "guide": { "url": "/guides/reminder-card/", "text": "How to use the reminder card" } },
       { "q": "Voice reminders don’t work.", "a": "Voice input uses your phone’s speech recognition service, for example from Google. Make sure it is installed and enabled." },
-      { "home": true, "q": "Is SlideInk PRO a subscription?", "a": "No. You buy SlideInk PRO once and nothing is charged again. Notes are free. You need PRO only to create reminders, and you can try that for free for 14 days from your first saved reminder. Existing reminders keep working." },
+      { "home": true, "q": "Is SlideInk PRO a subscription?", "a": "No. You buy SlideInk PRO once and nothing is charged again. Notes are free. You need PRO only to create reminders, and you can try that for free for 30 days from your first saved reminder. Existing reminders keep working." },
       { "home": true, "q": "How do I get SlideInk PRO on a new phone?", "a": "Sign in with the same Google account you used to buy SlideInk PRO. The purchase is restored automatically – you don’t pay again." },
       { "q": "Are my notes transferred to a new phone?", "a": "Yes, with a backup. In SlideInk, open Backup and save your notes and reminders to a file or to Google Drive. On the new phone, install SlideInk and restore the backup before adding anything new, because restore works only in an empty SlideInk." }
     ]

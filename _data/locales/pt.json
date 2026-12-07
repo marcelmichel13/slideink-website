@@ -45,7 +45,7 @@
       "lead": "Escreva, desenhe, digite e registe o que importa sem sair do ecrã que está a utilizar.",
       "body": "Deslize o SlideInk a partir da lateral do telemóvel, escreva ou desenhe sobre qualquer app e escreva notas com o teclado. Com o SlideInk PRO, transforme as notas escritas em lembretes.",
       "see_slideink": "Como funciona",
-      "availability": "As notas são gratuitas. Experimente os lembretes gratuitamente durante 14 dias; depois, uma compra única do SlideInk PRO desbloqueia novos lembretes.",
+      "availability": "As notas são gratuitas. Experimente os lembretes gratuitamente durante 30 dias; depois, uma compra única do SlideInk PRO desbloqueia novos lembretes.",
       "video_label": "Demonstração do SlideInk: o painel de desenho desliza sobre o ecrã inicial do Android e nele são escritos à mão um traço amarelo e uma frase. Depois, «Ligar à mãe» é escrito no teclado, o sino define um lembrete para esta noite às 19:00 e às 19:00 aparece o cartão do lembrete.",
       "video_text": "Notas e lembretes – basta deslizar",
       "video_pause": "Pausar a animação",
@@ -73,7 +73,7 @@
     },
     "reminders": {
       "title": "Lembretes",
-      "description": "Crie lembretes a partir de uma nota escrita ou de um widget no ecrã inicial, onde também os pode ditar. Repita-os todos os dias, semanas, meses ou anos, e o modo Reunião silencia-os durante 1 a 4 horas. Criar lembretes é gratuito durante 14 dias a partir do primeiro lembrete guardado; depois, uma compra única do SlideInk PRO desbloqueia-o. Não é uma subscrição.",
+      "description": "Crie lembretes a partir de uma nota escrita ou de um widget no ecrã inicial, onde também os pode ditar. Repita-os todos os dias, semanas, meses ou anos, e o modo Reunião silencia-os durante 1 a 4 horas. Criar lembretes é gratuito durante 30 dias a partir do primeiro lembrete guardado; depois, uma compra única do SlideInk PRO desbloqueia-o. Não é uma subscrição.",
       "cards": [
         { "title": "Diretamente da sua nota", "description": "Escreva o que não pode esquecer e toque no sino. Escolha À noite, Amanhã, 15 minutos ou a sua própria data e hora.", "alt": "A nota escrita «Comprar tomate a caminho de casa» por cima de uma receita com horas rápidas de lembrete e data e hora personalizadas" },
         { "title": "Um cartão por cima da app que está a usar", "description": "No momento certo, o lembrete aparece por cima do que estiver a fazer. Deslize para a esquerda para o adiar, para a direita para o ocultar no sino ou para baixo para os ocultar todos de uma vez.", "alt": "O cartão de lembrete «Comprar tomate a caminho de casa» por cima da receita com Adiar e Concluído" }
@@ -83,7 +83,7 @@
       "eyebrow": "SLIDEINK PRO",
       "section_eyebrow": "WIDGETS",
       "title": "Notas e lembretes a partir do ecrã inicial.",
-      "description": "Adicione um widget do SlideInk e comece uma nota ou um lembrete num toque. Os widgets funcionam mesmo quando o SlideInk está desativado. Os widgets de notas são gratuitos. Criar novos lembretes é gratuito durante 14 dias a partir do momento em que guarda o primeiro lembrete; depois precisa do SlideInk PRO para os criar. Os lembretes já guardados continuam a funcionar.",
+      "description": "Adicione um widget do SlideInk e comece uma nota ou um lembrete num toque. Os widgets funcionam mesmo quando o SlideInk está desativado. Os widgets de notas são gratuitos. Criar novos lembretes é gratuito durante 30 dias a partir do momento em que guarda o primeiro lembrete; depois precisa do SlideInk PRO para os criar. Os lembretes já guardados continuam a funcionar.",
       "size_label": "Tamanho",
       "free_label": "Grátis",
       "how_title": "Como adicionar um widget",
@@ -163,7 +163,7 @@
       { "q": "Os meus lembretes não chegam a horas.", "a": "Permita as notificações do SlideInk e, quando for pedido, ative os lembretes exatos (Alarmes e lembretes). A poupança de bateria também pode atrasar os lembretes." },
       { "q": "Como adio ou oculto rapidamente um lembrete?", "a": "No cartão do lembrete, toque em Adiar ou deslize o cartão para a esquerda. Deslizando para a direita oculta-o no sino e deslizando para baixo oculta todos de uma vez. Está tudo explicado no guia", "guide": { "url": "/pt/guias/cartao-do-lembrete/", "text": "Como usar o cartão do lembrete" } },
       { "q": "Os lembretes por voz não funcionam.", "a": "A introdução por voz utiliza o serviço de reconhecimento de voz do telemóvel, por exemplo o da Google. Verifique se está instalado e ativado." },
-      { "home": true, "q": "O SlideInk PRO é uma subscrição?", "a": "Não. Compra o SlideInk PRO uma única vez e nada volta a ser cobrado. As notas são gratuitas. Só precisa do PRO para criar lembretes, e pode experimentá-lo gratuitamente durante 14 dias a partir do primeiro lembrete guardado. Os lembretes já guardados continuam a funcionar." },
+      { "home": true, "q": "O SlideInk PRO é uma subscrição?", "a": "Não. Compra o SlideInk PRO uma única vez e nada volta a ser cobrado. As notas são gratuitas. Só precisa do PRO para criar lembretes, e pode experimentá-lo gratuitamente durante 30 dias a partir do primeiro lembrete guardado. Os lembretes já guardados continuam a funcionar." },
       { "home": true, "q": "Como obtenho o SlideInk PRO num telemóvel novo?", "a": "Inicie sessão com a mesma conta Google com que comprou o SlideInk PRO. A compra é restaurada automaticamente – não paga novamente." },
       { "q": "As minhas notas são transferidas para um telemóvel novo?", "a": "Sim, com uma cópia de segurança. No SlideInk, abra Cópia de segurança e guarde as notas e os lembretes num ficheiro ou no Google Drive. No telemóvel novo, instale o SlideInk e restaure a cópia antes de adicionar algo novo, porque o restauro só funciona num SlideInk vazio." }
     ]
